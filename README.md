@@ -44,7 +44,7 @@ Full content: [`CLAUDE.md`](CLAUDE.md).
 
 ## Install
 
-One line, as a Claude Code plugin (Claude Code 2.1.275 or later):
+One line, as a Claude Code plugin (Claude Code 2.1.292 or later):
 
 ```bash
 claude plugin install token-optimization-skills --marketplace HermeticOrmus/token-optimization-skills
@@ -63,7 +63,7 @@ claude plugin marketplace add HermeticOrmus/token-optimization-skills
 claude plugin install token-optimization-skills@token-optimization-skills
 ```
 
-One line, with the [`skills`](https://skills.sh/docs) CLI, for Claude Code and other agents that read `.agents/skills`:
+One line, with the [`skills`](https://skills.sh/docs) CLI. It writes the skill to `.agents/skills` in the current project and links it into `.claude/skills` for Claude Code:
 
 ```bash
 npx skills add HermeticOrmus/token-optimization-skills
