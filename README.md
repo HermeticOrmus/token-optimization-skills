@@ -19,6 +19,8 @@
 
 > **A single `CLAUDE.md` for Claude Code token optimization. Environment variables and behavioral patterns that control cost, context, and thinking depth.**
 
+Install it with one line: see [Install](#install).
+
 ## The two vars that matter most
 
 ```bash
@@ -42,11 +44,48 @@ Full content: [`CLAUDE.md`](CLAUDE.md).
 
 ## Install
 
+One line, as a Claude Code plugin (Claude Code 2.1.275 or later):
+
+```bash
+claude plugin install token-optimization-skills --marketplace HermeticOrmus/token-optimization-skills
+```
+
+This adds the repository as a marketplace and installs its plugin, which provides the skill `token-optimization`. To check it:
+
+```bash
+claude plugin details token-optimization-skills@token-optimization-skills
+```
+
+The same in two steps:
+
+```bash
+claude plugin marketplace add HermeticOrmus/token-optimization-skills
+claude plugin install token-optimization-skills@token-optimization-skills
+```
+
+One line, with the [`skills`](https://skills.sh/docs) CLI, for Claude Code and other agents that read `.agents/skills`:
+
+```bash
+npx skills add HermeticOrmus/token-optimization-skills
+```
+
+### Manual copy
+
+The `CLAUDE.md` alone, into the current directory:
+
 ```bash
 curl -o CLAUDE.md https://raw.githubusercontent.com/HermeticOrmus/token-optimization-skills/main/CLAUDE.md
 ```
 
-Or as a [Claude Code skill](skills/token-optimization/), or as a [Cursor rule](.cursor/rules/token-optimization.mdc).
+The skill, by hand:
+
+```bash
+git clone https://github.com/HermeticOrmus/token-optimization-skills.git
+mkdir -p ~/.claude/skills
+cp -r token-optimization-skills/skills/token-optimization ~/.claude/skills/
+```
+
+Or copy the [Cursor rule](.cursor/rules/token-optimization.mdc) into your project.
 
 ## When this matters
 

@@ -1,0 +1,15 @@
+{
+  "name": "token-optimization-skills",
+  "description": "Token optimization for Claude Code",
+  "owner": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "plugins": [
+    {
+      "name": "token-optimization-skills",
+      "source": "./",
+      "description": "One skill for Claude Code token optimization: context compaction, thinking budget, selective reads, cache awareness"
+    }
+  ]
+}
