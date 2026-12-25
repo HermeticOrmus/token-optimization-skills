@@ -1,0 +1,12 @@
+{
+  "name": "token-optimization-skills",
+  "description": "One skill for Claude Code token optimization: context compaction, thinking budget, selective reads, cache awareness",
+  "author": {
+    "name": "HermeticOrmus",
+    "url": "https://github.com/HermeticOrmus"
+  },
+  "homepage": "https://github.com/HermeticOrmus/token-optimization-skills",
+  "repository": "https://github.com/HermeticOrmus/token-optimization-skills",
+  "license": "MIT",
+  "keywords": ["tokens", "cost", "context", "compaction", "skills"]
+}
